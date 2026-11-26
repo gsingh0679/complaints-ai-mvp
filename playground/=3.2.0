@@ -1,0 +1,3 @@
+Requirement already satisfied: psycopg[binary] in /home/guru/commonenv/lib/python3.12/site-packages (3.3.9)
+Requirement already satisfied: typing-extensions>=4.6 in /home/guru/commonenv/lib/python3.12/site-packages (from psycopg[binary]) (4.15.0)
+Requirement already satisfied: psycopg-binary==3.3.9 in /home/guru/commonenv/lib/python3.12/site-packages (from psycopg[binary]) (3.3.9)
